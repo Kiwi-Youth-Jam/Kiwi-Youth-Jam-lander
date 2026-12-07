@@ -43,34 +43,12 @@
 
 	const navBar = [
 		new NavbarDropdown({text: "About", navbarChildren: [
-			new NavbarLink({text: "About us", href: "/about"}),
-			new NavbarLink({text: "Contact us", href: "/contact"}),
-			new NavbarLink({text: "The team", href: "/team"}),
-			new NavbarLink({text: "Sponsors", href: "/sponsors"})
+			new NavbarLink({text: "About us", href: "/about"})
 		]}),
 
 		new NavbarDropdown({text: "Events", navbarChildren: [
-			new NavbarLink({text: "Our past events", href: "/events"}),
-			new NavbarLink({text: "Schedule", href: "/schedule"}),
-			new NavbarLink({text: "Game Showcase", href: "/games"}),
 			new NavbarLink({text: "Gallery", href: "/gallery"})
-		]}),
-
-		new NavbarDropdown({text: "The boring but important stuff", navbarChildren: [
-			new NavbarLink({text: 'Privacy policy', href: '/privacy'}),
-			new NavbarLink({text: 'Code of conduct', href: '/codeofconduct'}),
-			new NavbarLink({text: 'Safe guarding', href: '/safeguarding'})
-		]}),
-
-		new NavbarDropdown({text: 'For parents', navbarChildren: [
-			new NavbarLink({text: 'Safe guarding', href: '/safeguarding'}),
-			new NavbarLink({text: 'For parents', href: '/parents'}),
-			new NavbarLink({text: 'In the event of an emergency', href: '/emergency'}),
-			new NavbarLink({text: 'FAQ', href: '/faq'})
-		]}),
-
-		new NavbarLink({text: 'FAQ', href: '/faq'}),
-		new NavbarLink({text: "Sponsors", href: "/sponsors"})
+		]})
 	];
 </script>
 

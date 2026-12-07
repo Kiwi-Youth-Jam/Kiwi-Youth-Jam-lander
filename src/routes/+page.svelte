@@ -92,10 +92,6 @@
 			for (let j = 0; j <= sponsor_gap; j++)
 				carousel_images.splice(j*sponsor_gap, 0, `${CDN_URL}/carousel/sponsors/${sponsors[Math.round(Math.random() * (sponsors.length - 1))].href}`);
 
-			// Fetch the team
-			const team_req = await fetch(`${CDN_URL}/pages/team.json`);
-			team = await team_req.json();
-
 			await tick();
 
 			// Start animation
@@ -163,14 +159,4 @@
 			A game jam is an event where people compete in teams or solo
         </p>
     </div>
-</section>
-
-<section id="meet-the-team" class="py-8 flex flex-col items-center text-(--color-text-secondary) dark:text-(--color-text-secondary-dark)">
-	<h2 class="text-5xl font-bold mb-5">Meet the team</h2>
-
-	<Grid>
-		{#each team as team_member}
-			<GridCard name={team_member.name} image={team_member.image} description={team_member.short_description} />
-		{/each}
-	</Grid>
 </section>
