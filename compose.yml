@@ -1,0 +1,7 @@
+services:
+  kiwiyouthjam:
+    image: kiwiyouthjam:lander
+    container_name: kiwiyouthjam
+    restart: always
+    ports:
+      - "80:3000"
