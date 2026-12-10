@@ -2,6 +2,7 @@ FROM node:22-alpine AS builder
 RUN mkdir -p /app
 WORKDIR /app
 COPY package*.json /app
+npm install
 RUN npm ci
 COPY . .
 COPY .env .env
