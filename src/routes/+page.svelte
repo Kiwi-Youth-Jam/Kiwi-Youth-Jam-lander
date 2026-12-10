@@ -138,7 +138,7 @@
 	}
 </style>
 
-<section class="relative flex justify-center h-[60vh] md:mb-20">
+<section class="relative flex justify-center h-[60vh] md:mb-6">
 	<div class="p-3 flex flex-col justify-center items-center absolute top-[10svh] md:top-[20svh] text-center z-10 text-(--color-text-secondary) dark:text-(--color-text-secondary-dark)">
 		<h1 class="text-8xl m-0 md:text-9xl font-logo">KIWI YOUTH JAM</h1>
 		<h1 class="text-2xl font-display mb-5 max-w-2xl font-light">Proudly building and supporting the next generation of New Zealand game developers.</h1>

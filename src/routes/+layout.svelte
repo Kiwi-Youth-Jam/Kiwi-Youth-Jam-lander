@@ -48,7 +48,9 @@
 
 		new NavbarDropdown({text: "Events", navbarChildren: [
 			new NavbarLink({text: "Gallery", href: "/gallery"})
-		]})
+		]}),
+
+		new NavbarLink({text: "Privacy policy", href: "/privacy"})
 	];
 </script>
 
