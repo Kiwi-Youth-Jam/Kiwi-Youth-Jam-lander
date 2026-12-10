@@ -22,7 +22,7 @@
     let html = $derived(unified().use(remarkParse).use(remarkRehype, { allowDangerousHtml: true }).use(rehypeRaw).use(rehypeSanitize, rehypeSchema).use(rehypeStringify).process(md).then(result => String(result)));
 </script>
 
-<section class="{className} flex flex-col gap-4 doc-content">
+<section class="{className} flex flex-col doc-content">
     {#await html}
         <span>Loading...</span>
     {:then content}
