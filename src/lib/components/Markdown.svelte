@@ -18,11 +18,11 @@
         }
     };
 
-    const { md, class: className = "" } = $props();
+    const { md, class: className = "", as = "section" } = $props();
     let html = $derived(unified().use(remarkParse).use(remarkRehype, { allowDangerousHtml: true }).use(rehypeRaw).use(rehypeSanitize, rehypeSchema).use(rehypeStringify).process(md).then(result => String(result)));
 </script>
 
-<section class="{className} doc-content">
+<svelte:element this={as} class="{className} doc-content">
     {#await html}
         <span>Loading...</span>
     {:then content}
@@ -30,7 +30,7 @@
     {:catch error}
         <span>Failed to render Markdown: {error.message}</span>
     {/await}
-</section>
+</svelte:element>
 
 <style>
     .doc-content :global(h1), .doc-content :global(h2), .doc-content :global(h3), .doc-content :global(h4), .doc-content :global(h5), .doc-content :global(h6) {
