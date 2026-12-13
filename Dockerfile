@@ -5,7 +5,6 @@ COPY package*.json /app
 RUN npm install
 RUN npm ci
 COPY . .
-COPY .env .env
 RUN npm run build
 RUN npm prune --production
 
@@ -18,7 +17,6 @@ WORKDIR /app
 COPY --from=builder --chown=nodeuser:nodeuser /app/build build/
 COPY --from=builder --chown=nodeuser:nodeuser /app/node_modules node_modules/
 COPY package.json .
-COPY .env .env
 EXPOSE 3000
 ENV NODE_ENV=production
 CMD [ "node", "build" ]
